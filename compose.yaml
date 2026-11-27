@@ -1,0 +1,14 @@
+services:
+  music-bot:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      PUBLIC_URL: ${PUBLIC_URL:-}
+      DATA_DIR: /app/data
+    volumes:
+      - ./BOT_TOKEN.md:/app/BOT_TOKEN.md:ro
+      - music-data:/app/data
+volumes:
+  music-data:

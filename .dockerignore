@@ -1,0 +1,7 @@
+BOT_TOKEN.md
+.env
+.venv
+.git
+data
+__pycache__
+tests

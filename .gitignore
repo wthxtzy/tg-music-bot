@@ -1,0 +1,10 @@
+BOT_TOKEN.md
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+*.log
+.aws/
+.codex/
+.agents/
